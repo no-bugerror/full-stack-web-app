@@ -108,6 +108,9 @@ namespace SaaSApplicationManagement.Migrations
                         .HasColumnType("nvarchar(16)")
                         .HasMaxLength(16);
 
+                    b.Property<Guid?>("TenantId")
+                        .HasColumnType("uniqueidentifier");
+
                     b.HasKey("Id");
 
                     b.ToTable("SAM.CommonUser");
