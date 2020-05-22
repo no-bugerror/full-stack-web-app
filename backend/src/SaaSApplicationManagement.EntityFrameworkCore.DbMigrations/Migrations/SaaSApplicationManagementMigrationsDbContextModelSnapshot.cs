@@ -93,8 +93,8 @@ namespace SaaSApplicationManagement.Migrations
 
                     b.Property<string>("Phone")
                         .IsRequired()
-                        .HasColumnType("nvarchar(16)")
-                        .HasMaxLength(16);
+                        .HasColumnType("nvarchar(32)")
+                        .HasMaxLength(32);
 
                     b.Property<string>("Role")
                         .HasColumnType("nvarchar(16)")
