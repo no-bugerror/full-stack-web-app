@@ -91,15 +91,12 @@ namespace SaaSApplicationManagement.Migrations
                         .HasColumnType("bit")
                         .HasDefaultValue(false);
 
-                    b.Property<string>("Password")
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<string>("Phone")
                         .IsRequired()
                         .HasColumnType("nvarchar(16)")
                         .HasMaxLength(16);
 
-                    b.Property<string>("Roles")
+                    b.Property<string>("Role")
                         .HasColumnType("nvarchar(16)")
                         .HasMaxLength(16);
 
