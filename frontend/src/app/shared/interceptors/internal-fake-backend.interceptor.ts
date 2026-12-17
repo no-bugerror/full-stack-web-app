@@ -35,7 +35,7 @@ export class InternalFakeBackendInterceptor implements HttpInterceptor {
             name: 'fake-user',
             sex: 'boy',
             avatar: 'hacker',
-            email: 'mikcczhang@gmail.com',
+            email: 'luckysnake913@gmail.com',
             phone: '+86 15338593769',
             role: 'admin',
             description: 'this is a fake user',

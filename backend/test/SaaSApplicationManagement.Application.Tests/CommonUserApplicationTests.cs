@@ -37,7 +37,7 @@ namespace SaaSApplicationManagement
             var commonUser = await _service.GetListAsync(new CommonUserFilter());
             
             commonUser.TotalCount.ShouldBe(1);
-            commonUser.Items[0].Email.ShouldBe("mikcczhang@gmail.com");
+            commonUser.Items[0].Email.ShouldBe("luckysnake913@gmail.com");
         }
 
         [Fact]
@@ -45,7 +45,7 @@ namespace SaaSApplicationManagement
         {
             var commonUser = await _service.GetAsync(1);
             
-            commonUser.Email.ShouldBe("mikcczhang@gmail.com");
+            commonUser.Email.ShouldBe("luckysnake913@gmail.com");
         }
 
         [Fact]

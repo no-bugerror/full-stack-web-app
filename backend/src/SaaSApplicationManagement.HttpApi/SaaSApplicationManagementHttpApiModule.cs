@@ -90,9 +90,9 @@ namespace SaaSApplicationManagement
                         Version = "v1",
                         Contact = new OpenApiContact
                         {
-                            Email = "mikcczhang@gmail.com",
-                            Name = "zhang",
-                            Url = new Uri("https://github.com/deleteLater/my-first-full-stack-web-app")
+                            Email = "luckysnake913@gmail.com",
+                            Name = "Michael",
+                            Url = new Uri("https://github.com/no-bugerror/my-first-full-stack-web-app")
                         },
                         Description = "Web Api For SaaSApplicationManagement",
                     });

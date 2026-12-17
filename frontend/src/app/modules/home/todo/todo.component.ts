@@ -16,7 +16,7 @@ export class TodoComponent implements OnInit {
 
   testUser: User = {
     id: 1,
-    email: 'mikcczhang@gmail.com',
+    email: 'luckysnake913@gmail.com',
     name: 'zhang',
     avatar: 'default',
     role: 'admin',

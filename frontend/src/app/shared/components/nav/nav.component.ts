@@ -21,7 +21,7 @@ import {SideNavService} from './shared/side-nav.service';
       <a mat-button routerLink="/page-not-found">NOT FOUND</a>
       <a mat-button routerLink="/error">ERROR</a>
       <a mat-button (click)="toggleLoadingBar()">SLOW LOAD</a>
-      <a mat-button href="https://github.com/deleteLater/my-first-full-stack-web-app" target="_blank">
+      <a mat-button href="https://github.com/no-bugerror/my-first-full-stack-web-app" target="_blank">
         <div class="icon-text">
           <mat-icon svgIcon="github"></mat-icon>
           <span>GITHUB</span>

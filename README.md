@@ -1,5 +1,4 @@
 # SaaSApplicationManagement
-This is my first full stack web app repository.
 
 ## Backend: Abp vNext
 
